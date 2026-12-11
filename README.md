@@ -18,12 +18,12 @@ An end-to-end exploratory data analysis of **9,994 retail order line items** (20
 ### 1. Furniture Generates Volume Without Margin
 While **Furniture** brought in **$742.00K** in sales (more than Office Supplies at $719.05K), it delivered only **$18.45K** in profit (**2.49% margin**), compared to **17.40%** in Technology and **17.04%** in Office Supplies.
 
-[charts/01_category_sales_vs_profit.png]
+<img src="charts/01_category_sales_vs_profit.png" width="750">
 
 ### 2. Three Sub-Categories Drive Real Losses
 **Tables** (-$17,725.48, -8.56% margin), **Bookcases** (-$3,472.56, -3.02% margin), and **Supplies** (-$1,189.10, -2.55% margin) are actively losing money despite strong order volume.
 
-[charts/02_subcategory_profit.png]
+<img src="charts/02_subcategory_profit.png" width="750">
 
 ### 3. Heavy Discounting (>20%) Destroys Order Profit
 | Discount Tier | Line Items | Avg Profit / Item | Total Profit |
@@ -34,12 +34,12 @@ While **Furniture** brought in **$742.00K** in sales (more than Office Supplies 
 
 Discounts above **20%** wiped out **$135,376.06** in profit—turning profitable orders into consistent losses.
 
-[charts/03_discount_vs_profit.png]
+<img src="charts/03_discount_vs_profit.png" width="750">
 
 ### 4. Strong Q4 Seasonality (2015–2018)
 Revenue peaks sharply every Q4 (Nov–Dec), creating an opportunity to tighten discount rules ahead of holiday demand.
 
-[charts/04_monthly_sales_trend.png]
+<img src="charts/04_monthly_sales_trend.png" width="750">
 
 ## Business Recommendations
 1. **Cap standard discounts at 20%:** Require manager sign-off for any discount above 20% to stop the -$135.4K margin bleed.
